@@ -6,6 +6,6 @@
     "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientSetup-1.2.19.exe"
   ],
   "sha256": "7a7cb653ec6447f48036b7f8d31b878f752903f56ef02570bc53b00aaa3b67ba",
-  "releaseNotes": "同步 VIP 用户积分显示和退款提示",
+  "releaseNotes": "优化客户端使用体验，提升运行稳定性",
   "releaseDate": "2026-11-22"
 }

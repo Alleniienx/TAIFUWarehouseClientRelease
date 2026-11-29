@@ -1,11 +1,11 @@
 {
-  "version": "1.2.21",
-  "downloadUrl": "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.21.exe",
+  "version": "1.2.22",
+  "downloadUrl": "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.22.exe",
   "downloadUrls": [
-    "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.21.exe",
-    "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientSetup-1.2.21.exe"
+    "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.22.exe",
+    "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientSetup-1.2.22.exe"
   ],
-  "sha256": "0875adb4f412b03ea6bb130e6c0e81f306bf09d6fbbfacc39a477dc9edb838fd",
-  "releaseNotes": "\u65b0\u589e\u5e93\u5b58\u660e\u7ec6\u72ec\u7acb\u9875\uff0c\u652f\u6301\u6309\u7c7b\u578b\u7b5b\u9009\u6d41\u6c34\uff1b\u672a\u7b7e\u6536\u7684\u5907\u8d27\u5355\u53ef\u7f16\u8f91\u3002",
-  "releaseDate": "2026-11-27"
+  "sha256": "637362ea207e48534b15416fdf1d47881fe1707bdc7b66ffe58d03ae5f8c4354",
+  "releaseNotes": "\u5e93\u5b58\u5206\u6790\u6309\u5317\u4eac\u65f6\u95f4\u7684\u8ba2\u5355\u521b\u5efa\u65e5\u7edf\u8ba1\u9500\u91cf\uff0c\u540c\u4e00\u8ba2\u5355\u7684\u9884\u5360\u548c\u51fa\u5e93\u53ea\u8ba1\u4e00\u6b21\u3002",
+  "releaseDate": "2026-11-29"
 }

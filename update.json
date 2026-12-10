@@ -1,22 +1,22 @@
 {
-    "version":  "1.2.25",
-    "downloadUrl":  "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.25.exe",
+    "version":  "1.2.26",
+    "downloadUrl":  "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.26.exe",
     "downloadUrls":  [
-                         "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.25.exe",
-                         "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientSetup-1.2.25.exe"
+                         "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.26.exe",
+                         "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientSetup-1.2.26.exe"
                      ],
-    "sha256":  "06fbc141d97fe78501591fc53ce775d825f7a3d022085268cb9a722fd200c49c",
+    "sha256":  "094fbc7ed0c113a6a45ce811cc5e960ca1f518fac85fb52a582c3040f70e010d",
     "releaseNotes":  "\u4f18\u5316\u5ba2\u6237\u7aef\u4f7f\u7528\u4f53\u9a8c\uff0c\u63d0\u5347\u8fd0\u884c\u7a33\u5b9a\u6027",
     "releaseDate":  "2026-12-10",
     "deltas":  [
                    {
-                       "fromVersion":  "1.2.24",
-                       "sha256":  "90ca5497673bf4190b41de1b6f27edd84ebb3c5d93a6bc477e0fb43d7989b465",
+                       "fromVersion":  "1.2.25",
+                       "sha256":  "8506f3504b6296903f12c91dded76537538af1965e25b0968fc393ad21c6fe00",
                        "downloadUrls":  [
-                                            "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientDelta-1.2.24-1.2.25.exe",
-                                            "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientDelta-1.2.24-1.2.25.exe"
+                                            "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientDelta-1.2.25-1.2.26.exe",
+                                            "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientDelta-1.2.25-1.2.26.exe"
                                         ],
-                       "size":  667648
+                       "size":  785408
                    }
                ]
 }

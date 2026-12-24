@@ -1,22 +1,22 @@
 {
-    "version":  "1.2.30",
-    "downloadUrl":  "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.30.exe",
+    "version":  "1.2.31",
+    "downloadUrl":  "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.31.exe",
     "downloadUrls":  [
-                         "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.30.exe",
-                         "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientSetup-1.2.30.exe"
+                         "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientSetup-1.2.31.exe",
+                         "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientSetup-1.2.31.exe"
                      ],
-    "sha256":  "0c306c7689a6e781919a7ccf5b14f6dfdc9003943b99470f60e9c67271766e85",
-    "releaseNotes":  "\u626b\u63cf\u8bb0\u5f55\u548c\u6d88\u8d39\u660e\u7ec6\u652f\u6301\u70b9\u51fb\u8ba2\u5355\u7f16\u53f7\uff0c\u8df3\u8f6c\u81f3\u8ba2\u5355\u7ba1\u7406\u5e76\u7cbe\u786e\u67e5\u8be2\u5bf9\u5e94\u8ba2\u5355\u3002",
-    "releaseDate":  "2026-12-21",
+    "sha256":  "4b2b86bbdc0c40814b2cbc2c80540f5021dc60fa4ee7b2bf29495af0588668eb",
+    "releaseNotes":  "\u4e8c\u9500\u5e93\u65b0\u589e\u5230\u671f\u5012\u8ba1\u65f6\uff0c\u5269\u4f59\u4e0d\u8db3 7 \u5929\u6807\u7ea2\uff0c\u4e0d\u8db3 24 \u5c0f\u65f6\u6309\u5c0f\u65f6\u663e\u793a\u3002\u60ac\u505c\u53ef\u67e5\u770b\u5230\u671f\u65f6\u95f4\u548c\u4fdd\u7ba1\u89c4\u5219\u3002\u5230\u671f\u524d 7 \u5929\u5185\u53ef\u5728\u64cd\u4f5c\u83dc\u5355\u9009\u62e9\u300c\u7eed\u671f\u4e8c\u9500\u300d\uff0c\u6bcf\u5929 10 \u79ef\u5206\u3002",
+    "releaseDate":  "2026-12-24",
     "deltas":  [
                    {
-                       "fromVersion":  "1.2.29",
-                       "sha256":  "d818619c7c97cddf9fa3acabd873d0915e49f0f9f97c7ef38f786de5494c9e6f",
+                       "fromVersion":  "1.2.30",
+                       "sha256":  "0dfd01846af56ecbdbb780769b271de84428c79aa9f65fc3b0c4a6c8419cd359",
                        "downloadUrls":  [
-                                            "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientDelta-1.2.29-1.2.30.exe",
-                                            "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientDelta-1.2.29-1.2.30.exe"
+                                            "https://download.taifuwarehouse.dpdns.org/TAIFUWarehouseClientDelta-1.2.30-1.2.31.exe",
+                                            "https://raw.githubusercontent.com/Alleniienx/TAIFUWarehouseClientRelease/main/TAIFUWarehouseClientDelta-1.2.30-1.2.31.exe"
                                         ],
-                       "size":  847872
+                       "size":  1227776
                    }
                ]
 }
